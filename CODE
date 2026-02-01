@@ -1,0 +1,70 @@
+import java.util.ArrayList;
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        String name = "";
+        String place = "";
+        String price = "";
+        int choice;
+
+        do {
+            System.out.println("Online Rental");
+            System.out.println("1. Add rental");
+            System.out.println("2. View rental");
+            System.out.println("3. Edit rental");
+            System.out.println("4. Delete rental");
+            System.out.println("5. Exit");
+
+            System.out.print("Choose: ");
+            choice = sc.nextInt();
+            sc.nextLine();
+
+            System.out.println();
+
+            if (choice == 1) {
+                System.out.print("Enter prperty name");
+                name = sc.nextLine();
+
+                System.out.print("Enter location:");
+                place = sc.nextLine();
+
+                System.out.print("Enter rent price:");
+                price = sc.nextLine();
+            }
+
+            if (choice == 2) {
+                System.out.println("Property Name:" + name);
+                System.out.println("Location     : " + place);
+                System.out.println("Rent Price   : " + price);
+            }
+
+            if (choice == 3) {
+                System.out.print("New property name");
+                name = sc.nextLine();
+
+                System.out.print("New location:");
+                place = sc.nextLine();
+
+                System.out.print("New rent price:");
+                price = sc.nextLine();
+            }
+
+            if (choice == 4) {
+                name = "";
+                place = "";
+                price = "";
+                System.out.println("Rental removed");
+            }
+
+            if (choice == 5) {
+                System.out.println("Exit");
+            }
+
+            System.out.println();
+
+        } while (choice != 5);
+    }
+}
